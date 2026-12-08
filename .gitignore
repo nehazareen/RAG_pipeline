@@ -1,0 +1,10 @@
+.env
+.venv/
+.ipynb_checkpoints/
+chroma_db/
+__pycache__/
+
+.env
+.venv/
+.ipynb_checkpoints/
+chroma_db/
